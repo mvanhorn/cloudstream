@@ -254,7 +254,7 @@
     <string name="queued">në rradhë</string>
     <string name="no_subtitles">Pa titra</string>
     <string name="action_default">Parazgjedhur</string>
-    <string name="free_storage">Falas</string>
+    <string name="free_storage">Të lira</string>
     <string name="used_storage">Përdorur</string>
     <string name="app_storage">Aplikacion</string>
     <string name="movies">Filmat</string>
@@ -744,4 +744,6 @@
     </plurals>
     <string name="tv_layout_clock_settings">Shfaq orën në kohë reale</string>
     <string name="tv_layout_clock_settings_des">Shfaq një orë në krye të ekranit. Aplikohet në faqen kryesore dhe në luajtës</string>
+    <string name="subs_edge">Konturi</string>
+    <string name="log_cat">Logcat 🐈</string>
 </resources>
